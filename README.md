@@ -1,6 +1,6 @@
 # Gestão de Existências em Armazéns
 
-Projeto desenvolvido em **C++** no âmbito da unidade curricular de **Programação Orientada por Objetos (POO)**, do curso de Engenharia Informática.
+Projeto desenvolvido em **C++** no âmbito da unidade curricular de **Programação Orientada por Objetos (POO)**, do curso de Engenharia Informática da Universodade Politécnica de Bragança.
 
 ## Sobre o projeto
 
@@ -56,3 +56,4 @@ O projeto foi desenvolvido para ser compilado e executado no **Microsoft Visual 
 **Unidade Curricular:** Programação Orientada por Objetos  
 **Ano letivo:** 2026/2027  
 **Curso:** Engenharia Informática
+**Universidade:** UPB
