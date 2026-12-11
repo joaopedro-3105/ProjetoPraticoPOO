@@ -56,4 +56,3 @@ O projeto foi desenvolvido para ser compilado e executado no **Microsoft Visual 
 **Unidade Curricular:** Programação Orientada por Objetos  
 **Ano letivo:** 2026/2027  
 **Curso:** Engenharia Informática
-**Universidade:** UPB
