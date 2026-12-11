@@ -1,5 +1,6 @@
+#pragma once
 #include<string>
-#include<Colecao.h>
+#include"Colecao.h"
 
 using namespace std;
 
@@ -12,7 +13,9 @@ class produto{
         Colecao<existencia*> Existencia_armazem;
     public:
         produto(int cod, string d);
-        int mostraQtdeTotal();
-        int get_codigo();
-        string get_designacao();
+        void mostraQtdeTotal() const;
+        int get_codigo() const;
+        string get_designacao() const;
+        bool operator<(produto p) const;
+        bool insere_existencia(existencia *e);
 };

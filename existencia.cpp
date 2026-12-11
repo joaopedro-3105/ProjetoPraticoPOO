@@ -1,16 +1,16 @@
-#include<existencia.h>
-#include<armazem.h>
-#include<produto.h>
+#include"existencia.h"
+#include"armazem.h"
+#include"produto.h"
 
 using namespace std;
 
-int existencia::get_qtde(){
+int existencia::get_qtde() const{
     return qtde_prod;
 }
-armazem *existencia::get_armazem(){
+const armazem *existencia::get_armazem() const{
     return Armazem;
 }
-produto *existencia::get_prod(){
+const produto *existencia::get_prod() const{
     return Produto;
 }
 
@@ -23,11 +23,18 @@ bool existencia::operator<(existencia e) const{
 }
 
 
-existencia::existencia(const armazem *Armazem,const produto *Produto,int qtde){
+existencia::existencia(const armazem *Arm,const produto *Prod,int qtde){
+    Armazem = Arm;
+    Produto = Prod;
     qtde_prod = qtde;
 
 }
 
-bool existencia::aumenta_qtde(int n){
+void existencia::aumenta_qtde(int n){
     qtde_prod = qtde_prod + n;
+}
+void existencia::diminui_qtde(int n){
+    qtde_prod = qtde_prod - n;
+    if (qtde_prod < 0)
+        qtde_prod = 0;
 }
